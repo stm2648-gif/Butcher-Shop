@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme="halloween"], [data-theme="halloween"] *));
+
+:root {
+  --primary: #8c1d24;
+  --primary-hover: #6e151b;
+  --accent-soft: #f5ebe9;
+  --page-bg: #faf9f6;
+  --page-fg: #141210;
+  --card-bg: #ffffff;
+  --card-border: #e5e0d8;
+  --sub-bg: #f2efe9;
+  --muted-fg: #5c554e;
+  --hero-scrim: linear-gradient(135deg, #1b1514 0%, #3a1216 55%, #141010 100%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--page-bg);
+  color: var(--page-fg);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.font-serif-kr {
+  font-family: 'Noto Serif KR', serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+body[data-theme="halloween"] {
+  --primary: #ea580c;
+  --primary-hover: #c2410c;
+  --accent-soft: #2a1810;
+  --page-bg: #0c0a09;
+  --page-fg: #f5f2ee;
+  --card-bg: #171412;
+  --card-border: #332924;
+  --sub-bg: #14110f;
+  --muted-fg: #a8a29e;
+  --hero-scrim: linear-gradient(135deg, #09090b 0%, #241038 48%, #431407 100%);
+}
+
+body[data-theme="christmas"] {
+  --primary: #14532d;
+  --primary-hover: #0f3f22;
+  --accent-soft: #ebf3ee;
+  --page-bg: #faf9f6;
+  --page-fg: #141210;
+  --card-bg: #ffffff;
+  --card-border: #dce2dc;
+  --sub-bg: #f1f3ef;
+  --muted-fg: #525752;
+  --hero-scrim: linear-gradient(135deg, #113821 0%, #164e2e 52%, #69141a 100%);
+}
+
+.spooky-font {
+  transition: letter-spacing 0.2s ease;
+}
+
+body[data-theme="halloween"] .spooky-font {
+  font-family: 'Creepster', 'Noto Serif KR', serif;
+  letter-spacing: 0.04em;
+  text-shadow: 0 0 12px rgba(234, 88, 12, 0.45);
+}
+
+.blood-drip-bar {
+  display: none;
+  width: 100%;
+  height: 10px;
+  background: repeating-linear-gradient(
+    90deg,
+    #8c1d24 0px,
+    #8c1d24 14px,
+    transparent 14px,
+    transparent 24px
+  );
+}
+
+body[data-theme="halloween"] .blood-drip-bar {
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
