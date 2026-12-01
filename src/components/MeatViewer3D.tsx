@@ -27,8 +27,8 @@ import {
 
 export const TRIPO_MODEL_ID = '25f69db8-a33e-47da-81f9-9f9e65f63733';
 export const TRIPO_STUDIO_URL = `https://studio.tripo3d.ai/3d-model/${TRIPO_MODEL_ID}?utm_campaign=3d_model&invite_code=ZKIEQF`;
-export const PORK_BOARD_REF_IMAGE = '/assets/aistudio/image_cc82d1a8.png';
-export const HANWOO_COW_REF_IMAGE = '/assets/aistudio/image_e76108d4.png';
+export const PORK_BOARD_REF_IMAGE = `${import.meta.env.BASE_URL}assets/aistudio/image_cc82d1a8.png`;
+export const HANWOO_COW_REF_IMAGE = `${import.meta.env.BASE_URL}assets/aistudio/image_e76108d4.png`;
 
 let cachedPorkBoardImage: HTMLImageElement | null = null;
 let cachedHanwooCowImage: HTMLImageElement | null = null;
@@ -1372,7 +1372,7 @@ export function MeatViewer3D({
         return;
       }
       try {
-        const res = await fetch(`/models/${TRIPO_MODEL_ID}.glb`);
+        const res = await fetch(`${import.meta.env.BASE_URL}models/${TRIPO_MODEL_ID}.glb`);
         if (res.ok && res.headers.get('content-type')?.includes('model')) {
           const buf = await res.arrayBuffer();
           if (active && buf.byteLength > 0) {

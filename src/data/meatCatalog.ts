@@ -1,17 +1,19 @@
 import type { GuideCutItem, MeatProduct, ThemeMode } from '../types/butcher';
 
-const IMG_RIBEYE = '/src/assets/images/hanwoo_ribeye_raw_1795045389718.jpg';
-const IMG_STRIPLOIN = '/src/assets/images/hanwoo_striploin_raw_1795045390046.jpg';
-const IMG_TENDERLOIN = '/src/assets/images/hanwoo_tenderloin_raw_1795045391048.jpg';
-const IMG_CHUCK_SLICES = '/src/assets/images/hanwoo_chuck_slices_1795045391597.jpg';
-const IMG_BRISKET_YUKHOE = '/src/assets/images/hanwoo_brisket_raw_1795045392312.jpg';
-const IMG_GALBISAL = '/src/assets/images/hanwoo_galbisal_raw_1795500938495.jpg';
-const IMG_TOP_BLADE = '/src/assets/images/hanwoo_top_blade_1795500939123.jpg';
-const IMG_YUKHOE_RAW = '/src/assets/images/hanwoo_yukhoe_raw_1795500940320.jpg';
-const IMG_PORK_BELLY = '/src/assets/images/pork_belly_slab_1795045392407.jpg';
-const IMG_PORK_SLICES = '/src/assets/images/pork_belly_slices_1795500941403.jpg';
-const IMG_PORK_COLLAR = '/src/assets/images/pork_collar_raw_1795045392537.jpg';
-const IMG_PORK_RIBS = '/src/assets/images/pork_ribs_raw_1795045392824.jpg';
+const BASE = import.meta.env.BASE_URL;
+
+const IMG_RIBEYE = `${BASE}src/assets/images/hanwoo_ribeye_raw_1795045389718.jpg`;
+const IMG_STRIPLOIN = `${BASE}src/assets/images/hanwoo_striploin_raw_1795045390046.jpg`;
+const IMG_TENDERLOIN = `${BASE}src/assets/images/hanwoo_tenderloin_raw_1795045391048.jpg`;
+const IMG_CHUCK_SLICES = `${BASE}src/assets/images/hanwoo_chuck_slices_1795045391597.jpg`;
+const IMG_BRISKET_YUKHOE = `${BASE}src/assets/images/hanwoo_brisket_raw_1795045392312.jpg`;
+const IMG_GALBISAL = `${BASE}src/assets/images/hanwoo_galbisal_raw_1795500938495.jpg`;
+const IMG_TOP_BLADE = `${BASE}src/assets/images/hanwoo_top_blade_1795500939123.jpg`;
+const IMG_YUKHOE_RAW = `${BASE}src/assets/images/hanwoo_yukhoe_raw_1795500940320.jpg`;
+const IMG_PORK_BELLY = `${BASE}src/assets/images/pork_belly_slab_1795045392407.jpg`;
+const IMG_PORK_SLICES = `${BASE}src/assets/images/pork_belly_slices_1795500941403.jpg`;
+const IMG_PORK_COLLAR = `${BASE}src/assets/images/pork_collar_raw_1795045392537.jpg`;
+const IMG_PORK_RIBS = `${BASE}src/assets/images/pork_ribs_raw_1795045392824.jpg`;
 
 export const RAW_MEAT_DATABASE: MeatProduct[] = [
   {
